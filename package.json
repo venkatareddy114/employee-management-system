@@ -1,0 +1,23 @@
+{
+  "name": "employee-mangement-system",
+  "version": "1.0.0",
+  "description": "",
+  "main": "backend-db.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.6",
+    "express": "^5.2.1",
+    "jsonwebtoken": "^9.0.3",
+    "react": "^19.2.7",
+    "react-dom": "^19.2.7",
+    "react-scripts": "^0.0.0",
+    "uuid": "^14.0.0"
+  }
+}
